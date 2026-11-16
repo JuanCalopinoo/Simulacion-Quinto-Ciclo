@@ -1,0 +1,141 @@
+{
+  "generador": "Park-Miller",
+  "a": 16807,
+  "m": 2147483647,
+  "valida_para_n": [
+    1000,
+    10000,
+    100000,
+    1000000
+  ],
+  "pruebas": [
+    {
+      "N": 1000,
+      "secuencia_control_python": [
+        705894,
+        1126542223,
+        1579310009,
+        565444343,
+        807934826,
+        421520601,
+        2095673201,
+        1100194760,
+        1139130650,
+        552121545
+      ],
+      "secuencia_control_java": [
+        705894,
+        1126542223,
+        1579310009,
+        565444343,
+        807934826,
+        421520601,
+        2095673201,
+        1100194760,
+        1139130650,
+        552121545
+      ],
+      "firma_secuencia_completa_python": 774443628,
+      "firma_secuencia_completa_java": 774443628,
+      "puntos_dentro_iguales": true,
+      "pi_igual": true,
+      "semilla": 42
+    },
+    {
+      "N": 10000,
+      "secuencia_control_python": [
+        705894,
+        1126542223,
+        1579310009,
+        565444343,
+        807934826,
+        421520601,
+        2095673201,
+        1100194760,
+        1139130650,
+        552121545
+      ],
+      "secuencia_control_java": [
+        705894,
+        1126542223,
+        1579310009,
+        565444343,
+        807934826,
+        421520601,
+        2095673201,
+        1100194760,
+        1139130650,
+        552121545
+      ],
+      "firma_secuencia_completa_python": 406051450,
+      "firma_secuencia_completa_java": 406051450,
+      "puntos_dentro_iguales": true,
+      "pi_igual": true,
+      "semilla": 42
+    },
+    {
+      "N": 100000,
+      "secuencia_control_python": [
+        705894,
+        1126542223,
+        1579310009,
+        565444343,
+        807934826,
+        421520601,
+        2095673201,
+        1100194760,
+        1139130650,
+        552121545
+      ],
+      "secuencia_control_java": [
+        705894,
+        1126542223,
+        1579310009,
+        565444343,
+        807934826,
+        421520601,
+        2095673201,
+        1100194760,
+        1139130650,
+        552121545
+      ],
+      "firma_secuencia_completa_python": 56779258,
+      "firma_secuencia_completa_java": 56779258,
+      "puntos_dentro_iguales": true,
+      "pi_igual": true,
+      "semilla": 42
+    },
+    {
+      "N": 1000000,
+      "secuencia_control_python": [
+        705894,
+        1126542223,
+        1579310009,
+        565444343,
+        807934826,
+        421520601,
+        2095673201,
+        1100194760,
+        1139130650,
+        552121545
+      ],
+      "secuencia_control_java": [
+        705894,
+        1126542223,
+        1579310009,
+        565444343,
+        807934826,
+        421520601,
+        2095673201,
+        1100194760,
+        1139130650,
+        552121545
+      ],
+      "firma_secuencia_completa_python": 39046942,
+      "firma_secuencia_completa_java": 39046942,
+      "puntos_dentro_iguales": true,
+      "pi_igual": true,
+      "semilla": 42
+    }
+  ]
+}
