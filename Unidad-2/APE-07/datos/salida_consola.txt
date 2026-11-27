@@ -1,0 +1,12 @@
+APE 007 | MONTE CARLO | estimacion de pi | semilla = 42
+Medicion: tiempo interno de la simulacion (segundos); ejecutar varias veces si se requiere estabilidad.
+
+         N       PI EST.    ERROR ABS.     PYTHON (s)     JAVA (s)   IGUALES
+-----------------------------------------------------------------------------------
+     1,000   3.136000000   0.005592654       0.000301     0.000124        SI
+    10,000   3.164000000   0.022407346       0.002841     0.002029        SI
+   100,000   3.149040000   0.007447346       0.036571     0.010619        SI
+ 1,000,000   3.140704000   0.000888654       0.354300     0.017925        SI
+
+Control de reproducibilidad: primeros 10 enteros, firma de toda la secuencia y puntos dentro coinciden.
+Todos los tamanos: 1000, 10000, 100000, 1000000

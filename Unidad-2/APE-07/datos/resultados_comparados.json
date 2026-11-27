@@ -1,0 +1,52 @@
+{
+  "semilla": 42,
+  "pi_real": 3.141592653589793,
+  "fecha_utc": "2026-11-16T00:11:15.565099+00:00",
+  "nota_tiempos": "Medicion interna del calculo, solo esta ejecucion; no incluye arranque ni carga de dependencias.",
+  "filas": [
+    {
+      "N": 1000,
+      "semilla": 42,
+      "puntos_dentro": 784,
+      "pi_python": 3.136,
+      "pi_java": 3.136,
+      "error_absoluto": 0.005592653589792995,
+      "tiempo_python_s": 0.000301236,
+      "tiempo_java_s": 0.000124331,
+      "coinciden_resultados": true
+    },
+    {
+      "N": 10000,
+      "semilla": 42,
+      "puntos_dentro": 7910,
+      "pi_python": 3.164,
+      "pi_java": 3.164,
+      "error_absoluto": 0.02240734641020703,
+      "tiempo_python_s": 0.002840942,
+      "tiempo_java_s": 0.002029093,
+      "coinciden_resultados": true
+    },
+    {
+      "N": 100000,
+      "semilla": 42,
+      "puntos_dentro": 78726,
+      "pi_python": 3.14904,
+      "pi_java": 3.14904,
+      "error_absoluto": 0.007447346410206723,
+      "tiempo_python_s": 0.036571379,
+      "tiempo_java_s": 0.010618867,
+      "coinciden_resultados": true
+    },
+    {
+      "N": 1000000,
+      "semilla": 42,
+      "puntos_dentro": 785176,
+      "pi_python": 3.140704,
+      "pi_java": 3.140704,
+      "error_absoluto": 0.0008886535897931758,
+      "tiempo_python_s": 0.354299506,
+      "tiempo_java_s": 0.017924937,
+      "coinciden_resultados": true
+    }
+  ]
+}
